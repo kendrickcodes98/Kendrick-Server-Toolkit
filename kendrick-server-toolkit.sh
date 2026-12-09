@@ -4,14 +4,6 @@
 # A menu-driven Linux administration toolkit for Ubuntu, Debian and Proxmox VE.
 # Designed to be read-only by default. Destructive actions require confirmation.
 #
-# Install:
-#   chmod +x kendrick-server-toolkit.sh
-#   sudo ./kendrick-server-toolkit.sh
-#
-# Optional install:
-#   sudo install -m 0755 kendrick-server-toolkit.sh /usr/local/bin/kst
-#   sudo kst
-#
 # No packages are installed automatically.
 
 set -o pipefail

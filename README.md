@@ -1,61 +1,82 @@
-# Kendrick Server Toolkit
+# ⚡ Kendrick Server Toolkit
 
-A powerful all-in-one Bash toolkit for managing and monitoring Linux servers.
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Linux-orange?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Language-Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Version-1.0.0-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
 
-Designed for Ubuntu, Debian and Proxmox VE.
+<p align="center">
+  A powerful all-in-one toolkit for managing, monitoring and maintaining Linux servers.
+  <br />
+  <b>Simple commands. Powerful tools. Full control.</b>
+</p>
 
-## Installation
+<p align="center">
+  <a href="#-installation">Installation</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-usage">Usage</a> •
+  <a href="#-supported-systems">Compatibility</a>
+</p>
 
-Run this single command:
+---
+
+## 🚀 Installation
+
+Get started instantly with a single command:
 
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/kendrickcodes98/Kendrick-Server-Toolkit/refs/heads/main/kendrick-server-toolkit.sh)
 ```
 
-Or using wget:
+**Alternative installation using wget:**
 
 ```bash
 bash <(wget -qO- https://raw.githubusercontent.com/kendrickcodes98/Kendrick-Server-Toolkit/refs/heads/main/kendrick-server-toolkit.sh)
 ```
 
-## Features
-
-- System information and hardware overview
-- CPU, RAM and resource monitoring
-- Storage and disk management
-- Network diagnostics and connectivity tests
-- Docker container management
-- Proxmox VE management
-- Linux service management
-- System log analyzer
-- Backup and restore manager
-- Read-only security audit
-- Package maintenance
-- User and process management
-- Firewall status inspection
-- Diagnostic report generation
-
-## Supported Systems
-
-- Ubuntu
-- Debian
-- Proxmox VE
-- Other systemd-based Linux distributions (some features may vary)
-
-## Requirements
-
-- Bash
-- curl or wget
-- Linux environment
-- Root privileges for administrative operations
-
-The toolkit detects optional utilities automatically. It does not install packages automatically.
-
-## Usage
-
-Launch the toolkit:
+For administrative operations, run with root privileges:
 
 ```bash
+sudo bash <(curl -fsSL https://raw.githubusercontent.com/kendrickcodes98/Kendrick-Server-Toolkit/refs/heads/main/kendrick-server-toolkit.sh)
+```
+
+## ✨ Features
+
+| Icon | Module | Description |
+|:---:|---|---|
+| 🖥️ | System Information | CPU, RAM, kernel and hardware details |
+| 📊 | Resource Monitor | Memory, CPU and disk usage |
+| 💾 | Storage Manager | Disks, partitions, ZFS and LVM |
+| 🌐 | Network Diagnostics | DNS, ping, routing and port testing |
+| 🐳 | Docker Manager | Containers, images, logs and volumes |
+| ⚙️ | Proxmox Manager | VM, LXC and storage management |
+| 🔧 | Service Manager | Start, stop and manage systemd services |
+| 📜 | Log Analyzer | Inspect system, SSH and kernel logs |
+| 📦 | Backup Manager | Create, verify and restore archives |
+| 🛡️ | Security Audit | SSH, firewall and listening-port checks |
+| 🔄 | Maintenance | Package updates and system cleanup |
+| 👥 | User & Process Tools | Manage and inspect users and processes |
+| 📋 | Diagnostic Reports | Generate detailed server reports |
+
+## 🎯 Supported Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-Compatible-2C3E50?style=flat-square&logo=linux&logoColor=white" />
+</p>
+
+Designed for Ubuntu, Debian and Proxmox VE. Some features depend on available system utilities.
+
+## 💻 Usage
+
+Run the toolkit:
+
+```bash
+chmod +x kendrick-server-toolkit.sh
 sudo ./kendrick-server-toolkit.sh
 ```
 
@@ -71,20 +92,35 @@ View help:
 ./kendrick-server-toolkit.sh --help
 ```
 
-## Safety
+## 🔒 Safety
 
 - Read-only operations by default.
-- Confirmation required for potentially destructive operations.
-- No automatic package installation.
-- Backups are stored locally.
+- Confirmation prompts for potentially destructive actions.
+- No automatic installation of dependencies.
+- Backup and restore functionality.
+- Administrative permissions required only for privileged operations.
 
-Always review commands before confirming operations that modify your server.
+**Always review an operation before confirming changes to your server.**
 
-## License
+## 📂 Project Structure
 
-MIT License.
+```text
+Kendrick-Server-Toolkit/
+│
+├── kendrick-server-toolkit.sh
+└── README.md
+```
+
+## 📜 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-**Kendrick Server Toolkit**  
-Built for Linux server administrators.
+<p align="center">
+  <b>⚡ Kendrick Server Toolkit</b>
+  <br />
+  Built for Linux. Made for server administrators.
+  <br /><br />
+  <sub>Developed by Kendrick.</sub>
+</p>
